@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="18122" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useSafeAreas="YES" colorMatched="YES" initialViewController="CalculatorViewControllerID">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <scenes>
+        <!--Calculator View Controller-->
+        <scene sceneID="CalculatorViewControllerSceneID">
+            <objects>
+                <viewController id="CalculatorViewControllerID" customClass="CalculatorViewController" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="CalculatorViewControllerViewID">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                        <safeAreaInsets key="safeAreaInsets" top="44" left="0" bottom="34" right="0"/>
+                        <subviews>
+                            <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" textAlignment="natural" lineBreakMode="tailTruncation" translatesAutoresizingMaskIntoConstraints="NO" accessibilityIdentifier="displayLabel" id="displayLabelID">
+                                <rect key="frame" x="20" y="20" width="374" height="60"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="36"/>
+                                <color key="textColor" cocoaTouchSystemColor="labelColor"/>
+                                <nil key="highlightedColor"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="string" keyPath="textAlignment">right</userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </label>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" alignment="fill" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="mainStackViewID">
+                                <rect key="frame" x="20" y="100" width="374" height="776"/>
+                                <stackViewLayoutMarginsRelativeArrangement key="layoutMarginsRelativeArrangement" direction="topToBottom" layoutMargins="0,0,0,0"/>
+                                <subviews>
+                                    <!-- Row 1 -->
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="horizontal" distribution="fillEqually" alignment="fill" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="row1StackViewID">
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="button7">
+                                                <rect key="frame" x="0" y="0" width="80" height="60"/>
+                                                <state key="normal" title="7">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="32"/>
+                                                </state>
+                                                <accessibilityIdentifier>7</accessibilityIdentifier>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="button8">
+                                                <rect key="frame" x="88" y="0" width="80" height="60"/>
+                                                <state key="normal" title="8">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="32"/>
+                                                </state>
+                                                <accessibilityIdentifier>8</accessibilityIdentifier>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="button9">
+                                                <rect key="frame" x="176" y="0" width="80" height="60"/>
+                                                <state key="normal" title="9">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="32"/>
+                                                </state>
+                                                <accessibilityIdentifier>9</accessibilityIdentifier>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="buttonDivide">
+                                                <rect key="frame" x="264" y="0" width="80" height="60"/>
+                                                <state key="normal" title="/">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="32"/>
+                                                </state>
+                                                <accessibilityIdentifier>/</accessibilityIdentifier>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                    <!-- Row 2 -->
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="horizontal" distribution="fillEqually" alignment="fill" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="row2StackViewID">
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="button4">
+                                                <rect key="frame" x="0" y="0" width="80" height="60"/>
+                                                <state key="normal" title="4">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="32"/>
+                                                </state>
+                                                <accessibilityIdentifier>4</accessibilityIdentifier>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="button5">
+                                                <rect key="frame" x="88" y="0" width="80" height="60"/>
+                                                <state key="normal" title="5">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="32"/>
+                                                </state>
+                                                <accessibilityIdentifier>5</accessibilityIdentifier>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="button6">
+                                                <rect key="frame" x="176" y="0" width="80" height="60"/>
+                                                <state key="normal" title="6">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="32"/>
+                                                </state>
+                                                <accessibilityIdentifier>6</accessibilityIdentifier>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="buttonMultiply">
+                                                <rect key="frame" x="264" y="0" width="80" height="60"/>
+                                                <state key="normal" title="*">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="32"/>
+                                                </state>
+                                                <accessibilityIdentifier>*</accessibilityIdentifier>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                    <!-- Row 3 -->
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="horizontal" distribution="fillEqually" alignment="fill" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="row3StackViewID">
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="button1">
+                                                <rect key="frame" x="0" y="0" width="80" height="60"/>
+                                                <state key="normal" title="1">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="32"/>
+                                                </state>
+                                                <accessibilityIdentifier>1</accessibilityIdentifier>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="button2">
+                                                <rect key="frame" x="88" y="0" width="80" height="60"/>
+                                                <state key="normal" title="2">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="32"/>
+                                                </state>
+                                                <accessibilityIdentifier>2</accessibilityIdentifier>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="button3">
+                                                <rect key="frame" x="176" y="0" width="80" height="60"/>
+                                                <state key="normal" title="3">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="32"/>
+                                                </state>
+                                                <accessibilityIdentifier>3</accessibilityIdentifier>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="buttonMinus">
+                                                <rect key="frame" x="264" y="0" width="80" height="60"/>
+                                                <state key="normal" title="-">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="32"/>
+                                                </state>
+                                                <accessibilityIdentifier>-</accessibilityIdentifier>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                    <!-- Row 4 -->
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="horizontal" distribution="fillEqually" alignment="fill" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="row4StackViewID">
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="buttonC">
+                                                <rect key="frame" x="0" y="0" width="80" height="60"/>
+                                                <state key="normal" title="C">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="32"/>
+                                                </state>
+                                                <accessibilityIdentifier>C</accessibilityIdentifier>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="buttonPlusMinus">
+                                                <rect key="frame" x="88" y="0" width="80" height="60"/>
+                                                <state key="normal" title="+/-">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="32"/>
+                                                </state>
+                                                <accessibilityIdentifier>+/-</accessibilityIdentifier>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="buttonPercent">
+                                                <rect key="frame" x="176" y="0" width="80" height="60"/>
+                                                <state key="normal" title="%">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="32"/>
+                                                </state>
+                                                <accessibilityIdentifier>%</accessibilityIdentifier>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="buttonPlus">
+                                                <rect key="frame" x="264" y="0" width="80" height="60"/>
+                                                <state key="normal" title="+">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="32"/>
+                                                </state>
+                                                <accessibilityIdentifier>+</accessibilityIdentifier>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                    <!-- Row 5 -->
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="horizontal" distribution="fillProportionally" alignment="fill" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="row5StackViewID">
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="button0">
+                                                <rect key="frame" x="0" y="0" width="160" height="60"/>
+                                                <state key="normal" title="0">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="32"/>
+                                                </state>
+                                                <accessibilityIdentifier>0</accessibilityIdentifier>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="buttonDot">
+                                                <rect key="frame" x="168" y="0" width="80" height="60"/>
+                                                <state key="normal" title=".">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="32"/>
+                                                </state>
+                                                <accessibilityIdentifier>.</accessibilityIdentifier>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="buttonEqual">
+                                                <rect key="frame" x="256" y="0" width="80" height="60"/>
+                                                <state key="normal" title="=">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="32"/>
+                                                </state>
+                                                <accessibilityIdentifier>=</accessibilityIdentifier>
+                                            </button>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstItem="button0" firstAttribute="width" secondItem="buttonDot" secondAttribute="width" multiplier="2" id="button0WidthConstraint"/>
+                                        </constraints>
+                                    </stackView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="776" id="mainStackViewHeight"/>
+                                </constraints>
+                            </stackView>
+                        </subviews>
+                        <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="calibratedRGB"/>
+                        <constraints>
+                            <constraint firstItem="displayLabelID" firstAttribute="top" secondItem="CalculatorViewControllerViewID" secondAttribute="safeAreaLayoutGuideTop" constant="20" id="displayLabelTop"/>
+                            <constraint firstItem="displayLabelID" firstAttribute="leading" secondItem="CalculatorViewControllerViewID" secondAttribute="safeAreaLayoutGuideLeading" constant="20" id="displayLabelLeading"/>
+                            <constraint firstAttribute="trailing" secondItem="displayLabelID" secondAttribute="trailing" constant="20" id="displayLabelTrailing"/>
+                            <constraint firstItem="mainStackViewID" firstAttribute="top" secondItem="displayLabelID" secondAttribute="bottom" constant="12" id="mainStackViewTop"/>
+                            <constraint firstItem="mainStackViewID" firstAttribute="leading" secondItem="CalculatorViewControllerViewID" secondAttribute="safeAreaLayoutGuideLeading" constant="20" id="mainStackViewLeading"/>
+                            <constraint firstItem="mainStackViewID" firstAttribute="trailing" secondItem="CalculatorViewControllerViewID" secondAttribute="safeAreaLayoutGuideTrailing" constant="-20" id="mainStackViewTrailing"/>
+                            <constraint firstItem="mainStackViewID" firstAttribute="bottom" secondItem="CalculatorViewControllerViewID" secondAttribute="safeAreaLayoutGuideBottom" constant="-20" id="mainStackViewBottom"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="iBFIR" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+        </scene>
+    </scenes>
+</document>
